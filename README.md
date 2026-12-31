@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Langflow 2026 logo" width="96"></p>
 <h1 align="center">Langflow 2026</h1>
 <p align="center">Open source canvas for building AI agents and RAG flows, with MCP servers, triggers and a Python package for Windows</p>
+<p align="center"><b>Langflow 2026 1.14.1 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-1.14.1-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_langflow-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -21,37 +24,36 @@ On Windows there are three routes. Langflow Desktop is an MSI installer with dep
 
 ## Screenshots
 
-![Langflow canvas with a Simple Agent flow: Chat Input wired into an Agent component with a language model and a Calculator tool, a Chat Output node, and the component sidebar open on Data Sources, Models and Agents and Input and Output bundles](screenshots/langflow_canvas_agent_flow.jpg)
+![Langflow canvas with a Simple Agent flow: Chat Input wired into an Agent component with a language model and a Calculator tool, a Chat Output node, and the component sidebar open on Data Sources, Models and Agents and Input and Output bundles](screenshots/langflow-2026-1.jpg)
 
-![Langflow project MCP Server tab listing the GMAIL_AGENT and DOCUMENT_QA_RESUME_ACTION flows as tools, with a JSON config for uvx mcp-proxy pointing at the project sse endpoint and macOS/Linux and Windows and WSL tabs](screenshots/langflow_mcp_server.jpg)
+![Langflow project MCP Server tab listing the GMAIL_AGENT and DOCUMENT_QA_RESUME_ACTION flows as tools, with a JSON config for uvx mcp-proxy pointing at the project sse endpoint and macOS/Linux and Windows and WSL tabs](screenshots/langflow-2026-2.jpg)
 
 <p align="center">
   <a href="https://software-expert.cv/download_langflow-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Visual canvas with Python underneath:** Components are dropped onto a canvas and wired port to port. Each one has a code view with editable Python, and the New Custom Component button turns a component template into your own. Flows live as JSON, so they can be versioned, exported and imported between machines.
-
 - **Playground with step control:** The Playground runs a flow in the editor, shows the messages the agent produced at each step and lets you change inputs and run again without leaving the canvas. Chat sessions persist in the sidebar so a tweak can be compared against the previous reply.
-
 - **MCP server per project:** The MCP Server tab of a project lists its flows as tools, for example GMAIL_AGENT or DOCUMENT_QA_RESUME_ACTION, and prints the client config. The snippet launches uvx mcp-proxy against the project's /api/v1/mcp/project/<id>/sse endpoint and has separate macOS/Linux and Windows & WSL tabs. In 1.14 a project's own MCP servers can also be deployed like external ones.
-
 - **Component bundles:** The sidebar groups components into Input & Output, Data Sources, Models & Agents, Files, Processing, Flow Control and Utilities. Bundles cover LLM providers, vector stores, embeddings, web search, scraping, speech and integrations, and the language model field, the agent's tools and the chat inputs are all picked from the same library.
-
 - **Triggers and schedules:** 1.14 turned triggers into a first-class part of a project, with a settings page, an events drawer and a badge on the trigger node. Schedules are picked without writing cron. Event and action providers include GitHub App events, Jira Cloud issues, GitLab projects, Slack, Telegram bots, WhatsApp Business messages, Discord gateway messages, Confluence, ServiceNow and Salesforce. Delivery health is reported per trigger.
-
 - **Decision models, evals and datasets:** 1.14 added decision models with a Smart Router decision mode and standalone evaluators, with the decision evidence visible in results and traces. Flow evaluations with datasets are enabled by default. Decision models stay disabled until an administrator turns them on.
-
 - **Knowledge bases and RAG:** Knowledge bases ingest files and web pages through ingestion jobs, report chunk counts per job, and are staged until a deployment commits. Standalone Chroma vector store and Local DB nodes were retired in 1.14 in favour of Knowledge Base and Memory Base storage; Chroma Cloud data needs an administrator-led migration.
-
 - **APIs, deployment and workers:** Flows can be called through the REST API, the v2 Workflow API that reached GA in 1.14, or a project deployment packaged from a saved flow version. A database-backed background execution backend plus the langflow worker command handles scaled runs, and deployments can declare variables that must be approved before activation.
-
 - **Governance you can turn on:** Scoped API keys with permission settings, OAuth providers managed from Settings, audited offline encryption key rotation, a database maintenance mode, CLI support for SCIM directory administration, and upgrade reports that run compatibility checks from Settings before you move a database.
-
 - **Desktop, package and container:** Langflow Desktop bundles the dependencies into an MSI for Windows and a DMG for macOS, with no Python environment to manage. The same release ships as the langflow PyPI package and the langflowai/langflow Docker image. Desktop omits online-only features such as Shareable Playground and Voice Mode.
 
-## How it works
+## What's new in 1.14.1
+
+- **Visual canvas with Python underneath**
+- **Playground with step control**
+- **MCP server per project**
+- **Component bundles**
+
+## How to install
 
 1. Pick an install path. For the Desktop app, open the download form on the Langflow site, fill in the details and download the MSI for Windows; the docs list the same route for macOS. For the Python package you need Python 3.11 to 3.14 and uv, and for Docker you need Docker Desktop.
 2. For the package route, make a fresh folder and a virtual environment in it: uv venv langflow-env, then activate it with langflow-env\Scripts\activate in PowerShell. Working in a fresh directory keeps old provider packages out of the install.
@@ -179,6 +181,14 @@ Components are discovered at startup from the installed packages, so restart the
 
 </details>
 
+<details>
+<summary>Where can I download Langflow 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Langflow 2026 1.14.1 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: langflow 2026 free download, langflow 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -186,6 +196,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cv/download_langflow-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
